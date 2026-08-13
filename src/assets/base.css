@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+  --stella-bg: #070916;
+  --stella-surface: rgba(15, 17, 35, 0.62);
+  --stella-surface-strong: rgba(11, 13, 31, 0.9);
+  --stella-line: rgba(255, 255, 255, 0.13);
+  --stella-text: #f6f3ff;
+  --stella-muted: rgba(238, 236, 250, 0.76);
+  --stella-violet: #b9aaf4;
+  --stella-success: #a7e8c9;
+  --sky-accent: #8b7cf6;
+  --sky-position: center;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--stella-violet);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(139, 124, 246, 0.55);
+}
